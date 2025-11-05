@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi I'm Rizon, I don't have much to say but oh well
 
-<!--
-**RizonFTW/RizonFTW** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I do too much for my Friends to list them here, but I mainly do system administration, Web Development, Discord Bot Developer and Game Development
 
-Here are some ideas to get you started:
+# Companies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Chief Technology Officer @ Nodebyte LTD
+- Devops Manager @ VeloxVPN
+- Developer @ ByteBrush
+- Developer @ SeasonalBots
+- Lead Developer @ Beyond Technologies
+
+# People I hate (Love) - Dev Friends
+- Connor
+- Harley
+- Toxic
+- Matt
+
+Yeah that's it - Bye!
